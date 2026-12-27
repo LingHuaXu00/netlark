@@ -1,6 +1,6 @@
 #pragma once
 
-#include <netlark/Copyable.h>
+#include <netlark/base/Copyable.h>
 
 #include <netinet/in.h>
 #include <sys/socket.h>

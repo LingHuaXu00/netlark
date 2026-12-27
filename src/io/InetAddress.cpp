@@ -1,4 +1,4 @@
-#include <netlark/InetAddress.h>
+#include <netlark/io/InetAddress.h>
 
 #include <arpa/inet.h>
 

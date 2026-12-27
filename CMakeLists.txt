@@ -8,10 +8,10 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 option(NETLARK_BUILD_TESTS "Build the netlark test suite" ON)
 
 add_library(netlark
-  src/Buffer.cpp
-  src/InetAddress.cpp
-  src/Socket.cpp
-  src/SocketOps.cpp
+  src/io/Buffer.cpp
+  src/io/InetAddress.cpp
+  src/io/Socket.cpp
+  src/io/SocketOps.cpp
 )
 add_library(netlark::netlark ALIAS netlark)
 

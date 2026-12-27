@@ -1,6 +1,6 @@
 #pragma once
 
-#include <netlark/InetAddress.h>
+#include <netlark/io/InetAddress.h>
 
 namespace netlark {
 namespace sockets {

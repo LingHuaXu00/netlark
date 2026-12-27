@@ -1,4 +1,4 @@
-#include <netlark/InetAddress.h>
+#include <netlark/io/InetAddress.h>
 
 #include <catch2/catch_test_macros.hpp>
 

@@ -1,7 +1,7 @@
 #pragma once
 
-#include <netlark/InetAddress.h>
-#include <netlark/Noncopyable.h>
+#include <netlark/io/InetAddress.h>
+#include <netlark/base/Noncopyable.h>
 
 namespace netlark {
 

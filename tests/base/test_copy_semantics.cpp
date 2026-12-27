@@ -1,8 +1,8 @@
-#include <netlark/Buffer.h>
-#include <netlark/Copyable.h>
-#include <netlark/InetAddress.h>
-#include <netlark/Noncopyable.h>
-#include <netlark/Socket.h>
+#include <netlark/io/Buffer.h>
+#include <netlark/base/Copyable.h>
+#include <netlark/io/InetAddress.h>
+#include <netlark/base/Noncopyable.h>
+#include <netlark/io/Socket.h>
 
 #include <catch2/catch_test_macros.hpp>
 

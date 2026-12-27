@@ -1,6 +1,6 @@
-#include <netlark/InetAddress.h>
-#include <netlark/Socket.h>
-#include <netlark/SocketOps.h>
+#include <netlark/io/InetAddress.h>
+#include <netlark/io/Socket.h>
+#include <netlark/io/SocketOps.h>
 
 #include <catch2/catch_test_macros.hpp>
 
