@@ -4,51 +4,63 @@
 
 #include <utility>
 
-namespace netlark {
+namespace netlark
+{
 
-Socket::~Socket() {
-    sockets::close(sockfd_);
-}
-
-Socket::Socket(Socket&& other) noexcept : sockfd_(other.sockfd_) {
-    other.sockfd_ = -1;
-}
-
-Socket& Socket::operator=(Socket&& other) noexcept {
-    if (this != &other) {
+    Socket::~Socket()
+    {
         sockets::close(sockfd_);
-        sockfd_ = other.sockfd_;
+    }
+
+    Socket::Socket(Socket &&other) noexcept : sockfd_(other.sockfd_)
+    {
         other.sockfd_ = -1;
     }
-    return *this;
-}
 
-void Socket::bindAddress(const InetAddress& addr) {
-    sockets::bind(sockfd_, addr);
-}
+    Socket &Socket::operator=(Socket &&other) noexcept
+    {
+        if (this != &other)
+        {
+            sockets::close(sockfd_);
+            sockfd_ = other.sockfd_;
+            other.sockfd_ = -1;
+        }
+        return *this;
+    }
 
-void Socket::listen() {
-    sockets::listen(sockfd_);
-}
+    void Socket::bindAddress(const InetAddress &addr)
+    {
+        sockets::bind(sockfd_, addr);
+    }
 
-void Socket::shutdownWrite() {
-    sockets::shutdownWrite(sockfd_);
-}
+    void Socket::listen()
+    {
+        sockets::listen(sockfd_);
+    }
 
-void Socket::setReuseAddr(bool on) {
-    sockets::setReuseAddr(sockfd_, on);
-}
+    void Socket::shutdownWrite()
+    {
+        sockets::shutdownWrite(sockfd_);
+    }
 
-void Socket::setTcpNoDelay(bool on) {
-    sockets::setTcpNoDelay(sockfd_, on);
-}
+    void Socket::setReuseAddr(bool on)
+    {
+        sockets::setReuseAddr(sockfd_, on);
+    }
 
-InetAddress Socket::localAddress() const {
-    return sockets::getLocalAddr(sockfd_);
-}
+    void Socket::setTcpNoDelay(bool on)
+    {
+        sockets::setTcpNoDelay(sockfd_, on);
+    }
 
-InetAddress Socket::peerAddress() const {
-    return sockets::getPeerAddr(sockfd_);
-}
+    InetAddress Socket::localAddress() const
+    {
+        return sockets::getLocalAddr(sockfd_);
+    }
 
-}  // namespace netlark
+    InetAddress Socket::peerAddress() const
+    {
+        return sockets::getPeerAddr(sockfd_);
+    }
+
+} // namespace netlark
