@@ -11,7 +11,7 @@ add_library(netlark
   src/Buffer.cpp
   src/InetAddress.cpp
   src/Socket.cpp
-  src/SocketsOps.cpp
+  src/SocketOps.cpp
 )
 add_library(netlark::netlark ALIAS netlark)
 

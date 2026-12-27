@@ -1,6 +1,6 @@
 #include <netlark/Socket.h>
 
-#include <netlark/SocketsOps.h>
+#include <netlark/SocketOps.h>
 
 #include <utility>
 
