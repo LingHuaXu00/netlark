@@ -1,5 +1,7 @@
 #pragma once
 
+#include <netlark/Copyable.h>
+
 #include <netinet/in.h>
 #include <sys/socket.h>
 
@@ -9,7 +11,7 @@
 namespace netlark {
 
 // IPv4 socket address. v1.0 supports IPv4 only.
-class InetAddress {
+class InetAddress : public Copyable {
 public:
     explicit InetAddress(uint16_t port = 0, bool loopbackOnly = false);
     InetAddress(const std::string& ip, uint16_t port);

@@ -24,5 +24,6 @@ function(netlark_add_test target)
 endfunction()
 
 netlark_add_test(netlark_test_buffer test_buffer.cpp)
+netlark_add_test(netlark_test_copy_semantics test_copy_semantics.cpp)
 netlark_add_test(netlark_test_inet_address test_inet_address.cpp)
 netlark_add_test(netlark_test_socket test_socket.cpp)

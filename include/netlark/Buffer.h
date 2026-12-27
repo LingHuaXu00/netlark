@@ -1,5 +1,7 @@
 #pragma once
 
+#include <netlark/Copyable.h>
+
 #include <cstddef>
 #include <string>
 #include <string_view>
@@ -10,7 +12,7 @@ namespace netlark {
 
 // A growable byte buffer with separate read and write positions.
 // It is not thread-safe; each connection owns its own buffers.
-class Buffer {
+class Buffer : public Copyable {
 public:
     static constexpr size_t kInitialSize = 1024;
 

@@ -1,17 +1,16 @@
 #pragma once
 
 #include <netlark/InetAddress.h>
+#include <netlark/Noncopyable.h>
 
 namespace netlark {
 
 // RAII wrapper around a socket file descriptor. Non-copyable, movable.
-class Socket {
+class Socket : public Noncopyable {
 public:
     explicit Socket(int sockfd) noexcept : sockfd_(sockfd) {}
     ~Socket();
 
-    Socket(const Socket&) = delete;
-    Socket& operator=(const Socket&) = delete;
     Socket(Socket&& other) noexcept;
     Socket& operator=(Socket&& other) noexcept;
 
