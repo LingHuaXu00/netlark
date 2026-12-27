@@ -6,12 +6,12 @@ namespace netlark {
 // A derived class can still define move operations explicitly.
 class Noncopyable {
 public:
-    Noncopyable(const Noncopyable&) = delete;
-    Noncopyable& operator=(const Noncopyable&) = delete;
+	Noncopyable(const Noncopyable&) = delete;
+	Noncopyable& operator=(const Noncopyable&) = delete;
 
 protected:
-    Noncopyable() = default;
-    ~Noncopyable() = default;
+	Noncopyable() = default;
+	~Noncopyable() = default;
 };
 
 }  // namespace netlark
