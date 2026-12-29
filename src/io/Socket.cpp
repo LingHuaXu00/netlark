@@ -53,6 +53,11 @@ namespace netlark
 		sockets::setTcpNoDelay(sockfd_, on);
 	}
 
+	void Socket::setKeepAlive(bool on)
+	{
+		sockets::setKeepAlive(sockfd_, on);
+	}
+
 	InetAddress Socket::localAddress() const
 	{
 		return sockets::getLocalAddr(sockfd_);

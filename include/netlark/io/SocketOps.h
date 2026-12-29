@@ -23,6 +23,7 @@ namespace netlark
 
 		void setReuseAddr(int sockfd, bool on);
 		void setTcpNoDelay(int sockfd, bool on);
+		void setKeepAlive(int sockfd, bool on);
 
 		InetAddress getLocalAddr(int sockfd);
 		InetAddress getPeerAddr(int sockfd);

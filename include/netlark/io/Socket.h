@@ -24,6 +24,7 @@ namespace netlark
 		void shutdownWrite();
 		void setReuseAddr(bool on);
 		void setTcpNoDelay(bool on);
+		void setKeepAlive(bool on);
 
 		InetAddress localAddress() const;
 		InetAddress peerAddress() const;

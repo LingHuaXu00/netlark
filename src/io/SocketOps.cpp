@@ -103,6 +103,15 @@ namespace netlark
 			}
 		}
 
+		void setKeepAlive(int sockfd, bool on)
+		{
+			const int value = on ? 1 : 0;
+			if (::setsockopt(sockfd, SOL_SOCKET, SO_KEEPALIVE, &value, sizeof(value)) < 0)
+			{
+				throwSystemError("setsockopt(SO_KEEPALIVE)");
+			}
+		}
+
 		InetAddress getLocalAddr(int sockfd)
 		{
 			sockaddr_in addr{};
